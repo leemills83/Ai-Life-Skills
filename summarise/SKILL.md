@@ -1,3 +1,8 @@
+---
+name: summarise
+description: Summarise any source (YouTube, article, PDF, book, podcast) into richly formatted Craft notes with interconnected reference documents. Usage: /summarise url-or-path [detailed|minimal] [general|expert|high school]
+---
+
 # Summarise Skill
 
 ## Overview
